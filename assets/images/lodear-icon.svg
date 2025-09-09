@@ -1,0 +1,24 @@
+<svg width="89" height="89" viewBox="0 0 89 89" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g clip-path="url(#clip0_799_1950)">
+<rect width="89" height="89" rx="12" fill="url(#pattern0_799_1950)"/>
+<path d="M66.5175 82.6237C66.4377 82.6698 66.3578 82.7156 66.2777 82.7612" stroke="#0D8CFF" stroke-linecap="round"/>
+<path d="M52.0753 87.3553C51.9855 87.3711 51.8958 87.3866 51.8059 87.4019" stroke="#0D8CFF" stroke-width="2" stroke-linecap="round"/>
+<path d="M37.0512 86.8535C36.9625 86.8379 36.8738 86.8219 36.7852 86.8057" stroke="#0D8CFF" stroke-width="3" stroke-linecap="round"/>
+<path d="M22.0124 80.5621C21.9369 80.5149 21.8616 80.4675 21.7864 80.4198" stroke="#0D8CFF" stroke-width="4" stroke-linecap="round"/>
+<path d="M8.14446 65.5205C8.10048 65.4443 8.05674 65.368 8.01323 65.2915" stroke="#0D8CFF" stroke-width="5" stroke-linecap="round"/>
+<path d="M22.501 6.39581C22.5808 6.34973 22.6608 6.30391 22.7409 6.25833" stroke="#0D8CFF" stroke-linecap="round"/>
+<path d="M36.9433 1.66426C37.033 1.64844 37.1228 1.6329 37.2126 1.61764" stroke="#0D8CFF" stroke-width="2" stroke-linecap="round"/>
+<path d="M51.9674 2.16604C52.0561 2.18168 52.1447 2.19759 52.2333 2.21379" stroke="#0D8CFF" stroke-width="3" stroke-linecap="round"/>
+<path d="M67.0062 8.45747C67.0817 8.50464 67.157 8.55205 67.2322 8.59969" stroke="#0D8CFF" stroke-width="4" stroke-linecap="round"/>
+<path d="M80.8741 23.4991C80.9181 23.5753 80.9618 23.6516 81.0053 23.728" stroke="#0D8CFF" stroke-width="5" stroke-linecap="round"/>
+</g>
+<defs>
+<pattern id="pattern0_799_1950" patternContentUnits="objectBoundingBox" width="1" height="1">
+<use xlink:href="#image0_799_1950"/>
+</pattern>
+<clipPath id="clip0_799_1950">
+<rect width="89" height="89" rx="12" fill="white"/>
+</clipPath>
+<image id="image0_799_1950" width="1" height="1" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAQSURBVHgBAQUA+v8AAAAAAAAFAAFkeJU4AAAAAElFTkSuQmCC"/>
+</defs>
+</svg>
